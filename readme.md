@@ -1,14 +1,34 @@
-# Emotion Detection Using NLP and SVM
+# 😊 Emotion Detection Using NLP, SVM and Streamlit
 
-## Project Overview
+## 📌 Project Overview
 
-This project focuses on **Emotion Detection from Text** using **Natural Language Processing (NLP)** and **Machine Learning** techniques. The objective is to classify textual data into different emotions such as **Joy, Sadness, Anger, Fear, Love, and Surprise**.
+This project focuses on **Emotion Detection from Text** using **Natural Language Processing (NLP)** and **Machine Learning** techniques. The model classifies user-provided text into one of six emotion categories:
 
-The project uses **TF-IDF Vectorization** for feature extraction and **Linear Support Vector Classifier (LinearSVC)** for classification. Hyperparameter tuning is performed using **GridSearchCV** to optimize model performance.
+- 😊 Joy
+- 😢 Sadness
+- 😠 Anger
+- 😨 Fear
+- ❤️ Love
+- 😲 Surprise
+
+The application uses **TF-IDF Vectorization** for feature extraction and a **Linear Support Vector Classifier (LinearSVC)** for classification. Hyperparameter tuning was performed using **GridSearchCV** to improve the model's performance. A user-friendly **Streamlit web application** was also developed for real-time emotion prediction.
 
 ---
 
-## Model Performance
+## 🚀 Live Demo
+
+🔗 **Streamlit App:**  
+https://emotion-detection-using-svm-nlp.streamlit.app/
+
+---
+
+## 📸 Application Preview
+
+![Emotion Detection Streamlit App](images/streamlit_app.png)
+
+---
+
+## 📊 Model Performance
 
 | Metric                | Value        |
 | --------------------- | ------------ |
@@ -17,249 +37,225 @@ The project uses **TF-IDF Vectorization** for feature extraction and **Linear Su
 | Hyperparameter Tuning | GridSearchCV |
 | Accuracy              | **90.15%**   |
 
-> Update the accuracy value with your final result if it differs.
+---
+
+## 🎯 Features
+
+- ✅ Text Emotion Classification
+- ✅ TF-IDF Feature Extraction
+- ✅ LinearSVC Classification
+- ✅ Hyperparameter Optimization using GridSearchCV
+- ✅ Interactive Streamlit Web Application
+- ✅ Real-Time Emotion Prediction
+- ✅ Model Persistence using Joblib
+- ✅ Clean and User-Friendly Interface
 
 ---
 
-## Project Results
+## 🗂 Dataset
 
-### Emotion Distribution
+The project uses an **Emotion Classification Dataset** consisting of text samples labeled into six emotion classes.
 
-![Emotion Distribution](images/emotion_distribution.png)
+### Emotion Categories
 
-The chart above shows the distribution of emotion categories in the training dataset.
+- Joy
+- Sadness
+- Anger
+- Fear
+- Love
+- Surprise
 
----
+### Dataset Files
 
-### Confusion Matrix
-
-![Confusion Matrix](images/confusion_matrix.png)
-
-The confusion matrix visualizes model performance across all emotion classes and helps identify misclassifications.
-
----
-
-### Sample Predictions
-
-![Sample Predictions](images/sample_predictions.png)
-
-The model can successfully predict emotions from previously unseen text inputs.
+- `train.txt`
+- `test.txt`
 
 ---
 
-## Problem Statement
-
-Understanding emotions expressed in text is an important task in Natural Language Processing. Emotion detection can be used in:
-
-* Social Media Monitoring
-* Customer Feedback Analysis
-* Chatbots and Virtual Assistants
-* Mental Health Support Systems
-* Product Review Analysis
-* Sentiment Analysis Applications
-
-The goal of this project is to build an accurate machine learning model capable of identifying emotions from text automatically.
-
----
-
-## Dataset
-
-The project uses an Emotion Classification Dataset containing text samples labeled with one of the following emotions:
-
-* Joy
-* Sadness
-* Anger
-* Fear
-* Love
-* Surprise
-
-Dataset Files:
-
-* `train.txt` – Training Dataset
-* `test.txt` – Testing Dataset
-
----
-
-## Project Workflow
+## 🔄 Project Workflow
 
 ### 1. Data Loading
 
-* Load training and testing datasets.
-* Inspect dataset structure.
+- Load training and testing datasets
+- Inspect dataset structure
 
 ### 2. Exploratory Data Analysis (EDA)
 
-* Dataset information.
-* Missing value analysis.
-* Emotion distribution analysis.
-* Data visualization.
+- Dataset information
+- Missing value analysis
+- Emotion distribution visualization
 
-### 3. Feature Engineering
+### 3. Text Preprocessing
 
-* TF-IDF Vectorization.
-* Stop-word removal.
-* Unigram and Bigram generation.
+- Lowercase conversion
+- Stopword removal
+- Text cleaning
 
-### 4. Model Training
+### 4. Feature Engineering
 
-* Linear Support Vector Classifier (LinearSVC).
-* Hyperparameter tuning using GridSearchCV.
+- TF-IDF Vectorization
+- Unigram & Bigram generation
 
-### 5. Model Evaluation
+### 5. Model Training
 
-* Accuracy Score.
-* Classification Report.
-* Confusion Matrix.
+- Linear Support Vector Classifier (LinearSVC)
+- Hyperparameter tuning using GridSearchCV
 
-### 6. Prediction System
+### 6. Model Evaluation
 
-* Real-time emotion prediction function.
-* Sample predictions on unseen text.
+- Accuracy Score
+- Classification Report
+- Confusion Matrix
 
-### 7. Model Persistence
+### 7. Model Saving
 
-* Save trained model using Joblib.
-* Save TF-IDF vectorizer for future predictions.
+- Save trained model using Joblib
+- Save TF-IDF vectorizer
 
----
+### 8. Streamlit Deployment
 
-## Technologies Used
-
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Scikit-learn
-* Joblib
+- Real-time emotion prediction through a web interface
 
 ---
 
-## Machine Learning Pipeline
+## 🧠 Machine Learning Pipeline
 
 ```text
-Text Input
-     ↓
-TF-IDF Vectorization
-     ↓
+Input Text
+      │
+      ▼
+Text Preprocessing
+      │
+      ▼
+TF-IDF Vectorizer
+      │
+      ▼
 LinearSVC
-     ↓
-Emotion Prediction
+      │
+      ▼
+Predicted Emotion
 ```
 
 ---
 
-## Features
+## 💻 Streamlit Web Application
 
-✅ Data Cleaning and Exploration
+The project includes a **Streamlit web application** where users can:
 
-✅ Emotion Distribution Visualization
-
-✅ TF-IDF Feature Extraction
-
-✅ LinearSVC Classification
-
-✅ Hyperparameter Tuning with GridSearchCV
-
-✅ Classification Report
-
-✅ Confusion Matrix Visualization
-
-✅ Real-Time Emotion Prediction
-
-✅ Model Saving and Loading
+- Enter any sentence
+- Predict emotions instantly
+- View predictions in a clean and interactive interface
 
 ---
 
-## Sample Prediction
+## 🛠 Technologies Used
 
-Example Input:
-
-```python
-detect_emotion("I got promoted today and I am very happy")
-```
-
-Output:
-
-```text
-joy
-```
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Joblib
+- Streamlit
 
 ---
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 Emotion_Detection_Using_SVM/
 │
 ├── Emotion_Detection_Using_SVM.ipynb
-├── README.md
-├── requirements.txt
+├── app.py
 ├── emotion_detector.pkl
 ├── tfidf_vectorizer.pkl
+├── requirements.txt
+├── README.md
 │
 └── images/
     ├── emotion_distribution.png
     ├── confusion_matrix.png
-    └── sample_predictions.png
+    ├── sample_predictions.png
+    └── streamlit_app.png
 ```
 
 ---
 
-## Installation
+## ⚙️ Installation
 
-Clone the repository:
+### Clone the repository
 
 ```bash
 git clone https://github.com/your-username/Emotion_Detection_Using_SVM.git
+```
+
+### Navigate to the project directory
+
+```bash
 cd Emotion_Detection_Using_SVM
 ```
 
-Install dependencies:
+### Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the notebook:
+### Run the Streamlit application
 
 ```bash
-jupyter notebook
+streamlit run app.py
 ```
 
 ---
 
-## Business Applications
+## 💡 Sample Prediction
 
-This project can be applied in:
+### Input
 
-* Customer Feedback Analysis
-* Social Media Analytics
-* Brand Reputation Monitoring
-* Mental Health Support Systems
-* Product Review Analysis
-* Intelligent Chatbots
+```text
+I am feeling nervous.
+```
 
----
+### Output
 
-## Future Improvements
-
-* Compare with Logistic Regression and Naive Bayes.
-* Experiment with advanced NLP techniques.
-* Build a Streamlit web application.
-* Deploy the model to the cloud.
-* Explore deep learning approaches such as LSTM and Transformers.
+```text
+Fear
+```
 
 ---
 
-## Conclusion
+## 🌍 Business Applications
 
-This project demonstrates a complete NLP workflow for multi-class emotion classification. By combining TF-IDF feature extraction with LinearSVC and GridSearchCV, the model achieves strong performance and provides a practical solution for emotion detection from text.
+- Customer Feedback Analysis
+- Social Media Monitoring
+- Product Review Analysis
+- Mental Health Support Systems
+- Intelligent Chatbots
+- Virtual Assistants
+- Sentiment Analysis
 
 ---
 
-## Author
+## 🔮 Future Improvements
 
-**Rokeya Khatun**
+- Deploy using Docker
+- Compare with Transformer-based models (BERT)
+- Add probability/confidence score
+- Support batch predictions
+- Integrate speech-to-text emotion detection
+- Improve UI with custom themes
+
+---
+
+## 👩‍💻 Author
+
+**Mst. Rokeya Khatun**
 
 Aspiring Data Scientist | Machine Learning Enthusiast | NLP Learner
+
+- GitHub: https://github.com/ROKEYAKHATUN
+- LinkedIn: https://www.linkedin.com/in/rokeya-sriti/
+
+---
